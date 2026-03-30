@@ -1,0 +1,474 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.banner-container {
+    width: 100%;
+     /* Ajusta al ancho que desees */
+    margin: 0 auto;
+    overflow: hidden; /* Esto oculta las imágenes que no están activas */
+    border-radius: 8px;
+}
+
+.banner-track {
+    display: flex; /* Pone las imágenes en fila horizontal */
+    width: 100%;
+    transition: transform 0.6s ease-in-out; /* Velocidad del deslizamiento */
+}
+
+.banner-track img {
+    width: 100%; /* Cada imagen ocupa todo el ancho del contenedor */
+    flex-shrink: 0; /* Evita que las imágenes se encojan */
+    display: block;
+}
+
+.carrusel {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    overflow: hidden; /* Oculta las imágenes que no están a la vista */
+    border-radius: 8px;
+}
+
+.carrusel-slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out; /* Hace que el cambio sea suave */
+    width: 100%;
+}
+
+.carrusel-slides img {
+    width: 100%;
+    flex-shrink: 0; /* Evita que las imágenes se achiquen */
+}
+
+/* Estilo de las Flechas Negras */
+.flecha {
+    position: absolute;
+    top: 30%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.7); /* Negro con transparencia */
+    color: white;
+    border: none;
+    padding: 15px 10px;
+    cursor: pointer;
+    font-size: 24px;
+    z-index: 10;
+    border-radius: 30px;
+}
+
+.prev { left: 0; }
+.next { right: 0; }
+
+.flecha:hover { background: black; }
+
+/* Estilo de los Circulitos */
+.indicadores {
+    bottom: 15px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    position: relative;
+    top: 10px;
+    right: 20px;
+}
+
+.punto {
+    width: 8px;
+    height: 8px;
+    background-color: rgba(27, 6, 6, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.punto.activo {
+    background-color: red; /* Color cuando está seleccionado */
+    transform: scale(1.2);
+}
+
+/*imagenes*/
+
+.vea1   {
+   width: 40%; 
+   display: flex;
+   left: 90px;
+   position: relative;
+   top: 30px;
+}
+
+.vea2   {
+    width: 40%;
+    display: flex;
+    position: relative;
+    left: 650px;
+    top: -139px;
+}
+
+/*cajas*/
+
+.caja1  {
+    height: 330px;
+    width: 40%;
+    background-color: #EBEBEB;
+    left: 90px;
+    position: relative;
+    top: -100px;
+    border-radius: 20px;
+   
+}
+
+.h1class    {
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+
+.pe{
+  position: relative;
+  top: 25px;
+  font-size: 13px;
+  left: 20px;
+}
+
+.roja1  {
+    width: 90px;
+    background-color: #9D1E23;
+    position: relative;
+    left: 357px;
+    padding: 10px 10px;
+    border-radius: 20px;
+    text-align: center;
+    top: -20px;
+    color: white;
+}
+
+
+
+.caja2  {
+    height: 330px;
+    width: 40%;
+    background-color: #EBEBEB;
+    left: 650px;
+    position: relative;
+    top: -430px;
+    border-radius: 20px;
+}
+
+.h1cla{
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+
+.pes{
+  position: relative;
+  top: 25px;
+  font-size: 13px;
+  left: 20px;
+}
+
+.roja2{
+    width: 90px;
+    background-color: #9D1E23;
+    position: relative;
+    left: 380px;
+    padding: 10px 10px;
+    border-radius: 20px;
+    text-align: center;
+    top: -20px;
+    color: white;
+}
+
+/*Caja1*/
+
+.cont-categorias{
+  display: flex;            /* Alinea las "tarjetas" de lado a lado */
+  justify-content: center;  /* Las centra en la pantalla */
+  gap: 20px;                /* Espacio entre cada categoría */
+  text-align: center;       /* Centra el texto debajo de la imagen */
+}
+
+.categoria {
+  display: flex;
+  flex-direction: column;   /* Hace que el texto se ponga DEBAJO de la imagen */
+  align-items: center;      /* Centra los elementos internamente */
+  width: 150px;             /* Ajusta esto según el tamaño de tus imágenes */
+}
+
+.categoria img {
+  width: 100%;              /* La imagen ocupa el ancho de la tarjeta */
+  height: auto;
+  margin-bottom: 10px;      /* Espacio entre la imagen y el texto */
+}
+
+.categoria span {
+  font-weight: bold;
+  font-family: sans-serif;
+  font-size: 14px;
+}
+
+.ver{
+    font-size: 13px;
+    top: 25px;
+    position: relative;
+    font-weight: bold;
+    color: #9D1E23;
+    text-align: center;
+   
+}
+
+
+
+
+/*CAJA2*/
+
+.cont-categorias2{
+  display: flex;            /* Pone los items uno al lado del otro */
+  justify-content: space-around; /* Distribuye el espacio entre ellos */
+  align-items: flex-end;    /* Alinea las imágenes por la base */
+  padding: 20px;
+  max-width: 800px;         /* Ajusta según el ancho de tu caja gris */
+}
+
+.categorias {
+  display: flex;
+  flex-direction: column;   /* LA CLAVE: Pone el span DEBAJO de la imagen */
+  align-items: center;      /* Centra el texto con respecto a la imagen */
+  width: 120px;             /* Ancho fijo para que el texto no se desparrame */
+  text-align: center;   
+}
+
+.categoria img {
+  width: 100%;              /* La imagen ocupa el ancho de la tarjeta */
+  height: auto;
+  margin-bottom: 10px;      /* Espacio entre la imagen y el texto */
+}
+
+.categoria span {
+  font-weight: bold;
+  font-family: sans-serif;
+  font-size: 14px;
+}
+
+.ver2{
+    font-size: 13px;
+    top: 25px;
+    position: relative;
+    font-weight: bold;
+    color: #9D1E23;
+    text-align: center;
+   
+}
+
+/*Lo Mejor de la semana*/
+
+.cont-lomejor   {
+    width: 81%;
+    height: 50px;
+    background-color: #EBEBEB;
+    border-radius: 20px 20px 0 0;
+    position: relative;
+    display: flex;
+    left: 90px;
+    top: -400px;
+}
+
+.lomejor{
+    font-size: 20px;
+    top: 15px;
+    position: relative;
+    left: 20px;
+}
+
+
+
+/* Sección de Ofertas */
+.ofertas-semana {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    position: relative;
+    top: -420px;
+}
+
+.header-seccion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header-seccion h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Controles del Carrusel */
+.controles-carrusel {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-carrusel {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: #555;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.btn-carrusel:hover {
+    background-color: #f0f0f0;
+    color: #ED1C24; /* Rojo plazaVea */
+    border-color: #ED1C24;
+}
+
+.btn-carrusel:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Contenedor del Carrusel */
+.contenedor-carrusel {
+    overflow: hidden; /* Oculta lo que sale del contenedor */
+    width: 100%;
+}
+
+.track-carrusel {
+    display: flex;
+    transition: transform 0.5s ease; /* Animación de movimiento */
+    gap: 15px; /* Espacio entre tarjetas */
+    padding: 10px 0;
+}
+
+/* Tarjeta de Producto */
+.tarjeta-producto {
+    background: white;
+    border-radius: 8px;
+    padding: 15px;
+    min-width: calc(25% - 11.25px); /* 4 tarjetas por vista, ajustando el gap */
+    box-sizing: border-box; /* Incluye padding en el ancho */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: box-shadow 0.3s ease;
+}
+
+.tarjeta-producto:hover {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.descuento {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ED1C24; /* Rojo plazaVea */
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.tarjeta-producto img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: contain; /* Ajusta la imagen sin deformarla */
+    margin-bottom: 15px;
+}
+
+.info {
+    flex-grow: 1; /* Permite que la info ocupe el espacio disponible */
+}
+
+.marca {
+    font-size: 11px;
+    color: #777;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.nombre {
+    font-size: 14px;
+    height: 40px; /* Altura fija para alinear textos */
+    overflow: hidden;
+    margin: 5px 0 10px 0;
+    line-height: 1.3;
+}
+
+.vendido {
+    font-size: 12px;
+    color: #999;
+    margin: 0 0 10px 0;
+}
+
+.precios {
+    margin-top: auto;
+}
+
+.precio-tachado {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 13px;
+    display: block;
+}
+
+.precio-actual {
+    color: #d32f2f;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Botón Agregar */
+.btn-agregar {
+    width: 100%;
+    background: white;
+    color: #ED1C24;
+    border: 2px solid #ED1C24;
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-agregar:hover {
+    background: #ED1C24;
+    color: white;
+}
+
+/* Responsividad */
+@media (max-width: 1024px) {
+    .tarjeta-producto {
+        min-width: calc(33.33% - 10px); /* 3 tarjetas por vista */
+    }
+}
+
+@media (max-width: 768px) {
+    .tarjeta-producto {
+        min-width: calc(50% - 7.5px); /* 2 tarjetas por vista */
+    }
+}
+
+@media (max-width: 480px) {
+    .tarjeta-producto {
+        min-width: calc(100%); /* 1 tarjeta por vista */
+    }
+}

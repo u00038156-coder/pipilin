@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+    
+  
+  <header class="header-pv">
+  <div class="header-container">
+    <div class="logo">
+      <img src="LogoPlazaVea.svg" alt="Plaza Vea">
+    </div>
+
+    <div class="menu-toggle">
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <span class="menu-text">Menú</span>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="¿Qué estás buscando?">
+      <button class="search-icon">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path></svg>
+      </button>
+    </div>
+
+    <div class="header-actions">
+      <div class="action-item hide-mobile">
+        <span class="icon">📦</span>
+        <span>Mis pedidos</span>
+      </div>
+      <div class="action-item">
+        <span class="icon">👤</span>
+        <span class="hide-mobile">Mi cuenta</span>
+        <span class="arrow">▼</span>
+      </div>
+      <div class="cart-container">
+        <span class="icon-cart">🛒</span>
+        <span class="cart-badge">0</span>
+      </div>
+    </div>
+  </div>
+</header>
+   
+
+
+     
+     
+   <main>
+       <div class="banner-container">
+
+    <div class="banner-track" id="track">
+        <img src="bannerplazavea.webp" alt="Oferta 1">
+        <img src="plazaveabanner.webp" alt="Oferta 2">
+        
+    </div>
+</div>
+
+<button class="flecha prev" id="btnPrev">&#10094;</button>
+    <button class="flecha next" id="btnNext">&#10095;</button>
+
+    <div class="indicadores" id="puntos">
+        <span class="punto activo" data-idx="0"></span>
+        <span class="punto" data-idx="1"></span>
+    </div>
+
+
+    <img class="vea1" src="vea1.webp" alt="">
+    <img class="vea2" src="vea2.webp" alt="">
+
+
+
+    <div class="cajas">
+        <div class="caja1">
+            <h1 class="h1class">Supermercado</h1>
+            <p class="pe">Descubre nuestra gran variedad de productos y recibe <br>
+                tu pedido el mismo dia, desde 1 hora.</p>
+            <div class="roja1">
+                 Ingresar
+            </div>
+
+            <div class="cont-categorias">
+
+            <div class="categoria">
+                <img src="carnes.webp" alt="" width="100px">
+                <span>Carnes, Aves, Pescado</span>
+            </div>
+            
+            <div class="categoria">
+                <img src="lacteos.webp" alt="" width="100px">
+                <span>Lácteos</span>
+            </div>
+
+            <div class="categoria">
+                <img src="frutas.webp" alt="" width="100px">
+                <span>Frutas y Verduras</span>
+            </div>
+
+            <div class="categoria">
+                <img src="abarrotes.webp" alt="" width="100px">
+                <span>Abarrotes</span>
+            </div>
+        
+            </div>
+
+            <div class="ver">
+                <span>Ver todas las categorias</span>
+            </div>
+            
+        </div>
+
+        <div class="caja2">
+            <h1 class="h1cla">Electro, Hogar y mas</h1>
+            <p class="pes">Lo ultimo en tecnologia, electrohogar, deportes, moda, <br>
+                infantil y mas. Entregas dede 24 hrs.</p>
+
+            <div class="roja2">
+                Ingresar
+            </div>
+
+        <div class="cont-categorias2">
+                
+            <div class="categorias">
+                <img src="televisor.webp" alt="" width="100px">
+                <span>Televisores</span>
+            </div>
+            
+            <div class="categorias">
+                <img src="juguetes.webp" alt="" width="100px">
+                <span>Juguetes</span>
+            </div>
+
+            <div class="categorias">
+                <img src="dormitorio.webp" alt="" width="100px">
+                <span>Dormitorio</span>
+            </div>
+
+            <div class="categorias">
+                <img src="linea blanca.webp" alt="" width="100px">
+                <span>Línea Blanca</span>
+            </div>
+            </div>
+            <div class="ver2">
+                <span>Ver todas las categorias</span>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="cont-lomejor">
+       <span class="lomejor">Lo mejor de la semana en Electro y Hogar</span>
+    </div>
+
+
+    <section class="ofertas-semana">
+
+    <div class="contenedor-carrusel">
+        <div class="track-carrusel" id="track">
+            <div class="tarjeta-producto">
+                <span class="descuento">-19%</span>
+                <img src="refrigerador.webp" alt="Refrigeradora Indurama">
+                <div class="info">
+                    <p class="marca">INDURAMA</p>
+                    <p class="nombre">Refrigeradora INDURAMA 521L No Frost</p>
+                    <p class="vendido">Por Plaza Vea</p>
+                    <div class="precios">
+                        <span class="precio-tachado">S/ 2,099.00</span>
+                        <span class="precio-actual">S/ 1,699.00</span>
+                    </div>
+                </div>
+                <button class="btn-agregar">AGREGAR</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <span class="descuento">-35%</span>
+                <img src="cama.webp" alt="Cama Americana Forli">
+                <div class="info">
+                    <p class="marca">FORLI</p>
+                    <p class="nombre">Cama Americana FORLI Acqua 1 Plaza + SC</p>
+                    <p class="vendido">Por Plaza Vea</p>
+                    <div class="precios">
+                        <span class="precio-tachado">S/ 599.00</span>
+                        <span class="precio-actual">S/ 389.00</span>
+                    </div>
+                </div>
+                <button class="btn-agregar">AGREGAR</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <span class="descuento">-24%</span>
+                <img src="lonchera.webp" alt="Lonchera Marvel Spiderman">
+                <div class="info">
+                    <p class="marca">MARVEL</p>
+                    <p class="nombre">Lonchera MARVEL Spiderman</p>
+                    <p class="vendido">Por Plaza Vea</p>
+                    <div class="precios">
+                        <span class="precio-tachado">S/ 97.90</span>
+                        <span class="precio-actual">S/ 73.43</span>
+                    </div>
+                </div>
+                <button class="btn-agregar">AGREGAR</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <span class="descuento">-37%</span>
+                <img src="silla de bebe.webp" alt="Silla de Comer para Bebé">
+                <div class="info">
+                    <p class="marca">LITTLE STEP</p>
+                    <p class="nombre">Silla de Comer para Bebé LITTLE STEP</p>
+                    <p class="vendido">Por Plaza Vea</p>
+                    <div class="precios">
+                        <span class="precio-tachado">S/ 159.00</span>
+                        <span class="precio-actual">S/ 99.00</span>
+                    </div>
+                </div>
+                <button class="btn-agregar">AGREGAR</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <span class="descuento">-17%</span>
+                <img src="https://via.placeholder.com/200x200?text=Smartphone" alt="Smartphone Xiaomi">
+                <div class="info">
+                    <p class="marca">XIAOMI</p>
+                    <p class="nombre">Smartphone XIAOMI Redmi 12C 6.71"</p>
+                    <p class="vendido">Por Plaza Vea</p>
+                    <div class="precios">
+                        <span class="precio-tachado">S/ 529.00</span>
+                        <span class="precio-actual">S/ 439.00</span>
+                    </div>
+                </div>
+                <button class="btn-agregar">AGREGAR</button>
+            </div>
+             <div class="tarjeta-producto">
+                <span class="descuento">-20%</span>
+                <img src="https://via.placeholder.com/200x200?text=Zapatera" alt="Zapatera Viva Home">
+                <div class="info">
+                    <p class="marca">VIVA HOME</p>
+                    <p class="nombre">Zapatera VIVA HOME Venecia 2 Cajones</p>
+                    <p class="vendido">Por Plaza Vea</p>
+                    <div class="precios">
+                        <span class="precio-tachado">S/ 249.00</span>
+                        <span class="precio-actual">S/ 199.00</span>
+                    </div>
+                </div>
+                <button class="btn-agregar">AGREGAR</button>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+   </main>
+    
+     
+
+      
+
+   
+
+           
+     
+
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

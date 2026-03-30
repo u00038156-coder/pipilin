@@ -1,0 +1,112 @@
+:root {
+  --pv-red: #c81912; /* El rojo característico */
+}
+
+body { margin: 0; font-family: Arial, sans-serif; }
+
+.header-pv {
+  background-color: var(--pv-red);
+  padding: 10px 20px;
+  color: white;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Logo */
+.logo img { height: 40px; }
+
+/* Menú hamburguesa */
+.menu-toggle {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 8px;
+  transition: 0.2;
+  padding: 7px 15px;
+  border-radius: 20px;
+}
+
+.menu-toggle:hover  {
+   background-color: #9D1E23;
+}
+
+
+.hamburger span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: white;
+  margin: 4px 0;
+}
+
+/* Barra de búsqueda */
+.search-bar {
+  flex-grow: 1;
+  display: flex;
+  background: white;
+  border-radius: 25px;
+  padding: 5px 15px;
+  align-items: center;
+}
+.search-bar input {
+  border: none;
+  width: 100%;
+  padding: 8px;
+  outline: none;
+  font-size: 14px;
+}
+.search-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  opacity: 0.6;
+}
+
+/* Acciones (Pedidos, Cuenta, Carrito) */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.action-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.arrow { font-size: 10px; margin-left: 2px; }
+
+.cart-container {
+  position: relative;
+  cursor: pointer;
+  font-size: 24px;
+}
+.cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  background: white;
+  color: var(--pv-red);
+  font-size: 10px;
+  font-weight: bold;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hide-mobile { display: none; }
+  .header-container { gap: 10px; }
+  .menu-text { display: none; }
+}
